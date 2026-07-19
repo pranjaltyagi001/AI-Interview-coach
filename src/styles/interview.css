@@ -1,0 +1,113 @@
+.interview-page {
+  min-height: calc(100vh - 86px);
+  padding: 72px 6%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  background: linear-gradient(180deg, #07111f 0%, #050a14 100%);
+}
+
+.interview-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.pill {
+  display: inline-flex;
+  padding: 10px 18px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.14);
+  color: #93c5fd;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.interview-header h1 {
+  font-size: clamp(2rem, 3vw, 2.7rem);
+  margin: 0;
+}
+
+.interview-header p,
+.progress {
+  color: #94a3b8;
+}
+
+.question-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 28px;
+  padding: 34px;
+  box-shadow: 0 30px 90px rgba(17, 24, 39, 0.2);
+}
+
+.question-card h2 {
+  margin-bottom: 16px;
+  font-size: 1.65rem;
+}
+
+.question-card p {
+  color: #d1d5db;
+  line-height: 1.8;
+}
+
+textarea {
+  width: 100%;
+  min-height: 240px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: white;
+  padding: 20px;
+  font-size: 1rem;
+  resize: vertical;
+  outline: none;
+}
+
+textarea:focus {
+  border-color: #60a5fa;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.14);
+}
+
+.interview-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+button.secondary,
+button.primary {
+  padding: 16px 24px;
+  border-radius: 999px;
+  font-weight: 700;
+  border: none;
+}
+
+button.secondary {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+}
+
+button.primary {
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 720px) {
+  .interview-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .interview-actions {
+    justify-content: stretch;
+  }
+}

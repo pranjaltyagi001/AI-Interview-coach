@@ -1,0 +1,42 @@
+.setup-page,
+.interview-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #08101f;
+  padding: 40px;
+}
+
+.setup-card,
+.question-card {
+  width: 600px;
+  background: rgba(255,255,255,.05);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255,255,255,.1);
+  border-radius: 20px;
+  padding: 30px;
+  color: white;
+}
+
+.setup-card h1,
+.interview-page h1{
+    margin-bottom:20px;
+}
+
+.setup-card select,
+textarea{
+    width:100%;
+    padding:15px;
+    margin:15px 0;
+    border:none;
+    border-radius:10px;
+    background:#17233f;
+    color:white;
+    font-size:16px;
+}
+
+textarea{
+    margin-top:25px;
+    resize:none;
+}
